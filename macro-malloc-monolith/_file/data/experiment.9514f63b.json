@@ -1,0 +1,74 @@
+{
+  "title": "Allocator sweep",
+  "question": "Which allocator should OCaml and OxCaml use by default?",
+  "metrics": [ "wall_time", "max_rss" ],
+  "dimensions": [
+    {
+      "name": "compiler",
+      "kind": "categorical",
+      "values": [ "ocaml", "oxcaml" ]
+    },
+    {
+      "name": "allocator",
+      "kind": "categorical",
+      "values": [
+        "glibc", "glibc_tuned", "jemalloc", "tcmalloc", "mimalloc"
+      ],
+      "default": "glibc"
+    }
+  ],
+  "configs": {
+    "cfg_19a920ed9b5dd66aaf3a5a96caaa05f7": {
+      "compiler": "ocaml",
+      "allocator": "glibc"
+    },
+    "cfg_236badd011dfed05f7f495725078b100": {
+      "compiler": "ocaml",
+      "allocator": "glibc_tuned"
+    },
+    "cfg_788beed5b93498bcf179cf026f470b5e": {
+      "compiler": "ocaml",
+      "allocator": "jemalloc"
+    },
+    "cfg_8aaf7cb3b0bb1bb0235b59f0c8dfa371": {
+      "compiler": "ocaml",
+      "allocator": "mimalloc"
+    },
+    "cfg_e16c0df65eaf307641501ec5b81cc049": {
+      "compiler": "ocaml",
+      "allocator": "tcmalloc"
+    },
+    "cfg_f74e96059f349d2caeb2975d8cad0162": {
+      "compiler": "oxcaml",
+      "allocator": "glibc"
+    },
+    "cfg_ed593bb4b1c0222e7f9b5b7f749e0b8c": {
+      "compiler": "oxcaml",
+      "allocator": "glibc_tuned"
+    },
+    "cfg_b5e398a18866d29bf72c32c266f87a7d": {
+      "compiler": "oxcaml",
+      "allocator": "jemalloc"
+    },
+    "cfg_59a314532fe040e3b5523cc382f27453": {
+      "compiler": "oxcaml",
+      "allocator": "mimalloc"
+    },
+    "cfg_da71ee925c85e5671aaf71b7275fa481": {
+      "compiler": "oxcaml",
+      "allocator": "tcmalloc"
+    }
+  },
+  "compare": [
+    {
+      "over": [ "allocator" ],
+      "baseline": { "allocator": "glibc" },
+      "title": "Allocator comparison"
+    },
+    {
+      "over": [ "compiler" ],
+      "baseline": { "compiler": "ocaml" },
+      "title": "Compiler comparison"
+    }
+  ]
+}

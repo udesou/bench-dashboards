@@ -1,0 +1,37 @@
+{
+  "title": "Frame pointers and flambda (micro, 5.5.0)",
+  "question": "What do frame pointers and flambda cost or gain on OCaml 5.5.0?",
+  "metrics": [ "wall_time", "max_rss", "instructions" ],
+  "dimensions": [
+    {
+      "name": "fp",
+      "kind": "boolean",
+      "default": false,
+      "label": "frame pointers"
+    },
+    { "name": "flambda", "kind": "boolean", "default": false }
+  ],
+  "configs": {
+    "cfg_6764783f1ec7acb76b469b65621be996": { "fp": false, "flambda": false },
+    "cfg_ebbab61f0835c8050841871b4f86f6d8": { "fp": false, "flambda": true },
+    "cfg_e084dff434a60e27c85cda11bc90334e": { "fp": true, "flambda": false },
+    "cfg_0f866fcd73dbe75e116a00dd1599d053": { "fp": true, "flambda": true }
+  },
+  "compare": [
+    {
+      "over": [ "fp" ],
+      "baseline": { "fp": false },
+      "title": "Effect of frame pointers"
+    },
+    {
+      "over": [ "flambda" ],
+      "baseline": { "flambda": false },
+      "title": "Effect of flambda"
+    },
+    {
+      "over": [ "fp", "flambda" ],
+      "baseline": { "fp": false, "flambda": false },
+      "title": "Compiler configurations"
+    }
+  ]
+}

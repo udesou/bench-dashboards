@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCaml benchmark dashboards</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1b1e23; --muted: #5f6672; --bg: #fff; --link: #0b62c4; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6e6e6; --muted: #9aa1ab; --bg: #161616; --link: #6cb2ff; } }
+  body { font: 16px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); max-width: 40rem; margin: 3rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.4rem; margin-bottom: .25rem; }
+  ul { list-style: none; padding: 0; }
+  li { margin: 1.25rem 0; }
+  a { color: var(--link); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  p, small { color: var(--muted); margin: .15rem 0 0; }
+</style>
+</head>
+<body>
+<h1>OCaml benchmark dashboards</h1>
+<p>Results from <a href="https://github.com/ocaml-bench/running-ng">running-ng</a> runs.</p>
+<ul>
+  <li><a href="macro-malloc-monolith/">Allocator sweep</a>
+    <p>Which allocator should OCaml and OxCaml use by default?</p><small>macro, 2026-11</small></li>
+  <li><a href="micro-5.5-fp-flambda/">Frame pointers and flambda (OCaml 5.5.0)</a>
+    <p>What do frame pointers and flambda cost or gain on OCaml 5.5.0?</p><small>micro, 2026-08</small></li>
+  <li><a href="pr14571-owl/">Owl under faster minor GC (ocaml#14571)</a>
+    <p>Where does owl_gc regress under ocaml#14571, and do glibc malloc thresholds explain it?</p><small>macro, 2026-08</small></li>
+  <li><a href="pr14796-gc-pacing-s-o/">GC pacing over (s, o)</a>
+    <p>Does the GC pacing branch (ocaml#14796) beat trunk across minor heap sizes and space overheads?</p><small>macro, 2026-05</small></li>
+</ul>
+</body>
+</html>

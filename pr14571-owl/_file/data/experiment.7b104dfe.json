@@ -1,0 +1,649 @@
+{
+  "title": "Owl under faster minor GC (ocaml#14571)",
+  "question": "Where does owl_gc regress under ocaml#14571, and do glibc malloc thresholds explain it?",
+  "metrics": [ "wall_time", "max_rss" ],
+  "dimensions": [
+    {
+      "name": "runtime",
+      "kind": "categorical",
+      "values": [ "trunk", "pr14571" ]
+    },
+    {
+      "name": "malloc_tuned",
+      "kind": "boolean",
+      "default": false,
+      "label": "tuned malloc thresholds"
+    },
+    {
+      "name": "minor_heap",
+      "kind": "numeric",
+      "default": 262144,
+      "units": "words"
+    },
+    {
+      "name": "custom_major_ratio",
+      "kind": "numeric",
+      "default": 44,
+      "units": "pct"
+    }
+  ],
+  "configs": {
+    "cfg_c2a69e845cab6fb8d4b832cc0d81a185": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 11
+    },
+    "cfg_0e3ca311a7ebcd937a3c8476080055f5": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 176
+    },
+    "cfg_27d74e0fd767bb52ad925c563ffc8f6a": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 22
+    },
+    "cfg_b070455416e5248749f186879897b7be": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 44
+    },
+    "cfg_b24696aa345a390aec78b257fb8333c3": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 88
+    },
+    "cfg_9c6a6fe9d704b9457a3b9674874cd165": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 11
+    },
+    "cfg_2ad6e0f0f45cf13bc9d4576c876991de": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 176
+    },
+    "cfg_97f32ef5db2db8d89c09993417efc19d": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 22
+    },
+    "cfg_6cd5cbc1b6256405ee52de0fc802d532": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 44
+    },
+    "cfg_658f0b8033fed8d562ba3345576b562a": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 88
+    },
+    "cfg_f0d79ded682d9d3346b33341ace58a08": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 11
+    },
+    "cfg_e967b31c47bb187285879af99af1a5a5": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 176
+    },
+    "cfg_2e59889a9a1ffff2f201c3851fdf6e17": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 22
+    },
+    "cfg_1f10c36c128fee869045955001e6ac7c": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 44
+    },
+    "cfg_7721b292cfc27c8bb7648f47b5458cec": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 88
+    },
+    "cfg_5004731c31393850b81494d99e2b8ffa": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 11
+    },
+    "cfg_f8f5b97243cdc9834b3e8604a9bc3712": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 176
+    },
+    "cfg_4d90b12bf1265748d9b1733cb7d9b231": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 22
+    },
+    "cfg_088d4c8adad31efa7c4252baf4e3fa2c": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 44
+    },
+    "cfg_d54fc115cf1239ac6b977479427e9786": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 88
+    },
+    "cfg_1153c3427f8041c74685b4ed4112f7c2": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 11
+    },
+    "cfg_988ec01408580607a173a0653d423e23": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 176
+    },
+    "cfg_f558253096f301fec22a6a2220f24e9f": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 22
+    },
+    "cfg_5f118bb8328ae95aeaf29d770585646f": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 44
+    },
+    "cfg_479f7ab45ead39a9c621fc0a743b316e": {
+      "runtime": "pr14571",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 88
+    },
+    "cfg_cddcc269e5bd97018eb101885685c8f4": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 11
+    },
+    "cfg_76ce6dd48fe0b4f52b7dee93b297ed09": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 176
+    },
+    "cfg_bca574b984843094ba8c0e747512b708": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 22
+    },
+    "cfg_49e76b99c938cb07e89a85001b0facbb": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 44
+    },
+    "cfg_dce3e05d8eb6689f54a7f09616224961": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 88
+    },
+    "cfg_a9f11a4f8fc6e758c43762c3bb3c697f": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 11
+    },
+    "cfg_a2fcbb2c8c46088a0f151c61d405160b": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 176
+    },
+    "cfg_c7740b776f3bd46a81866b6c3012704b": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 22
+    },
+    "cfg_fe5fbcdd89e960ad856b5a76894e245b": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 44
+    },
+    "cfg_f9d1da3f70ee53423aebf7f34948aed2": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 88
+    },
+    "cfg_d2d054ce9dd9529a7753fb6ee8849008": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 11
+    },
+    "cfg_aacc5b8b2feab33600cb7e3488ab7bd1": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 176
+    },
+    "cfg_87d21ae8b4972c8bfbf06b2da1b9c7f1": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 22
+    },
+    "cfg_15d7801e0c310caa6c8ae96c2c740e16": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 44
+    },
+    "cfg_ae980ef7837376ba38644641bab37fc9": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 88
+    },
+    "cfg_40e5afc43896fb4853c9cb9ec42adee7": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 11
+    },
+    "cfg_898aca2b2bb13508a152a389e712f683": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 176
+    },
+    "cfg_d8117d12bac639fb66b1a229fd62b86d": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 22
+    },
+    "cfg_2d55eaacbcfaa45e3f45e3599f3bff37": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 44
+    },
+    "cfg_fe1b4c8dfb077931af02ec053fec58fe": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 88
+    },
+    "cfg_4bba968017b823fd25a139ce03cc0e30": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 11
+    },
+    "cfg_746e3872a62075068658dec2d474a93c": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 176
+    },
+    "cfg_8401256faa4aacab975aa5ae9a2c521d": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 22
+    },
+    "cfg_2f27eced604bf30d56b3d55a91b55969": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 44
+    },
+    "cfg_f1b333bbde4b0f858c909628a07ee85f": {
+      "runtime": "pr14571",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 88
+    },
+    "cfg_c0e6e413f1c472f5064f5af9b507478e": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 11
+    },
+    "cfg_b1e7b43df53a801b950b16a3c8958b69": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 176
+    },
+    "cfg_f103ed480ba1af07c2df20994bf64ebd": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 22
+    },
+    "cfg_c054673ed8d84782eb984109fff4926a": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 44
+    },
+    "cfg_1b4b034525429888a03125d3d37d0879": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 88
+    },
+    "cfg_3fa377c7421275ef1488b73d2ea23b8a": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 11
+    },
+    "cfg_fb223d583569be586a110f879c3f6aaf": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 176
+    },
+    "cfg_5c6a738a06c6fbb06b80478ba64cc39b": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 22
+    },
+    "cfg_dce247d7fe78318056531c4540b128ad": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 44
+    },
+    "cfg_63a459e618b067d8f01c4b542bc395aa": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 131072,
+      "custom_major_ratio": 88
+    },
+    "cfg_796d8745dfdc12fef3084af7b56c388c": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 11
+    },
+    "cfg_ed77187140de5da6ae34626af6c02224": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 176
+    },
+    "cfg_15bd9831f1988e24ecb754b52653999f": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 22
+    },
+    "cfg_3bdd0c5000f341028e2bf018a4632678": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 44
+    },
+    "cfg_e10f7118b7ac99a6e590eb90f414c23c": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 88
+    },
+    "cfg_0530e5f48e09a410d7fb08d6328e82d1": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 11
+    },
+    "cfg_8ae050b82f5aa806d6289f34e5fd3da9": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 176
+    },
+    "cfg_fe199f4ad185eb0728832fb712207da6": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 22
+    },
+    "cfg_faef0d83173f522a9579c3a139fcfd4f": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 44
+    },
+    "cfg_b28e67c706a354f81b4eded87e93b09a": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 262144,
+      "custom_major_ratio": 88
+    },
+    "cfg_bb33e573f7acd294d1665b5cfd1d0546": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 11
+    },
+    "cfg_834348f8c18ddc732ccd85b97f39d5e7": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 176
+    },
+    "cfg_4e0453ac3b9645dc6de8bd5b9641fb27": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 22
+    },
+    "cfg_e012938b61d241680617c072b220f995": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 44
+    },
+    "cfg_a2f60d2acba1fd9b26e2be6ab90d2f56": {
+      "runtime": "trunk",
+      "malloc_tuned": true,
+      "minor_heap": 524288,
+      "custom_major_ratio": 88
+    },
+    "cfg_2359ab3e1c6456718bd48ab7fdd63d69": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 11
+    },
+    "cfg_51934aab04f2dedde48e97f3eb00b335": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 176
+    },
+    "cfg_58801c7ded7b03baddc1889f0ef79bc3": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 22
+    },
+    "cfg_eba664cbe77a51bc2a25c22acf5838b2": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 44
+    },
+    "cfg_64840814a9df7cb12b30a0e63efb4b28": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 1048576,
+      "custom_major_ratio": 88
+    },
+    "cfg_badbade4aa5c5751d9d1477359553340": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 11
+    },
+    "cfg_a94f3f1ee87c28fdfd1c4c6cb46a0280": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 176
+    },
+    "cfg_f7f19db8c8b5cf941fada2ac3839ed09": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 22
+    },
+    "cfg_8f598c9a9da17941c04ee06e13733225": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 44
+    },
+    "cfg_798ba9a550f873700d0d86bf5fd4d2ef": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 131072,
+      "custom_major_ratio": 88
+    },
+    "cfg_f5b6d5e1c3f802331a5a25206531625a": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 11
+    },
+    "cfg_2076de434fb488ccc5ce866fc6fd0930": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 176
+    },
+    "cfg_a5f10f01659c4685e52bac39cf0e85e3": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 22
+    },
+    "cfg_d7110f787700bd1e21ef311278648335": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 44
+    },
+    "cfg_e10c30d8f9411416cc96ff7f2c6af1b2": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 2097152,
+      "custom_major_ratio": 88
+    },
+    "cfg_d9ad2a07fe1511f559a1d11dcae607e4": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 11
+    },
+    "cfg_c6dea7a5eeb24dfc4d8901c21f655a4c": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 176
+    },
+    "cfg_db587aba783636688bebeaacaec9ebb7": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 22
+    },
+    "cfg_fa58cd572fc3f807871e8c1a3dacb13f": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 44
+    },
+    "cfg_ec5f4f79a587f5896f32d3911f7c2a4a": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 262144,
+      "custom_major_ratio": 88
+    },
+    "cfg_6277f7ce2d9017a6cd1647227a861681": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 11
+    },
+    "cfg_727e5ace36c5a3ec283c81943c9be8d7": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 176
+    },
+    "cfg_1cfbcdcda53d47e9044dde73331cd9e3": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 22
+    },
+    "cfg_58028f64ab6e6fe4b52e01190475d48c": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 44
+    },
+    "cfg_70c92ea96a42e91f3b29d27a77964407": {
+      "runtime": "trunk",
+      "malloc_tuned": false,
+      "minor_heap": 524288,
+      "custom_major_ratio": 88
+    }
+  },
+  "compare": [
+    {
+      "over": [ "runtime" ],
+      "baseline": { "runtime": "trunk" },
+      "title": "Runtime comparison"
+    },
+    {
+      "over": [ "malloc_tuned" ],
+      "baseline": { "malloc_tuned": false },
+      "title": "Effect of malloc thresholds"
+    },
+    {
+      "over": [ "minor_heap", "custom_major_ratio" ],
+      "baseline": { "minor_heap": 262144, "custom_major_ratio": 44 },
+      "title": "GC parameter tuning"
+    }
+  ]
+}

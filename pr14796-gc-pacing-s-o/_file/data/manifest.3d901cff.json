@@ -1,0 +1,1219 @@
+{
+  "schema_version": "1.1",
+  "run_id": "monolith-2026-05-26-Tue-100301",
+  "created_at": "2026-05-26T10:03:01Z",
+  "machine": { "hostname": "monolith" },
+  "configs": [
+    {
+      "config_id": "cfg_c0656ac2329ecf8f884e62c398067172",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 1048576,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_7664805825c5b6daa0750612a42d6849",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 1048576,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_e00b0d9249139c620edc52eb5a4f8a59",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 1048576,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_b0b622356c036877076f7e2cdf910c74",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 1048576,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_5a38cba206eeead21c6aa006bfe8047c",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 1048576,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_1f33696d2edda24eebd38ee51859f25a",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 131072,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_735ed0cf3ceaf5a90449809bdc996a59",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 131072,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_12c81dc68ad98dd617e3658cdf2a322e",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 131072,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_1fba9b40b0f084940c4604bf115c8875",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 131072,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_2fd0a1f31c82e42a5c7d254e945f091a",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 131072,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_a74facf5ede308540e94ba91e2d3ce29",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 2097152,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_37cec6ab9164dc4c0fc9d075b2cfc183",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 2097152,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_03450ad1cfd4948e16ed30b93deec14b",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 2097152,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_6feb18f13528cdd81e0d02937ab4ecf0",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 2097152,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_47338c4932ae73ed5a796404fe760374",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 2097152,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_4156cf1b56743faf7edb62fa14b76808",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 262144,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_fd4be35ead3eaf1b7d9663aec763a36a",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 262144,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_55648031a8259d5bc3cda105429b9afb",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 262144,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_671410a0332e8bd2a2692b223f02ebe6",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 262144,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_dc11914665bdb819678d1ca1a41276f1",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 262144,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_61c6e6460cc4e59d69b6d827ed706f51",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 524288,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_4ddd096757ecb4e7aa124668c6a1a636",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 524288,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_fd058be6de9dce3d54dea0e4929d9c39",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 524288,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_4fbda6e28c833f5e0f2f014ecc7e9bc9",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 524288,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_0e962899c3729fb318deb273afaca56c",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-gc-pacing",
+        "commit": "gc-pacing-new+stdlib-events"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "gc-pacing",
+        "minor_heap": 524288,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-gc-pacing",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_4c187399f251a45e0c13848003595005",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 1048576,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_83478249e9b68fa87785b2c2750d34dc",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 1048576,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_186aa1bf391b6f25205392fe04c5e139",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 1048576,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_99589cd9348dbd9f725f6f7d555f529d",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 1048576,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_49ae118061e8c3825c59966e3b8386a8",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-1048576",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 1048576,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-1048576", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_8a27363a6d4c23fe133735aae6a992ca",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 131072,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_d80aa400aeb3e0c7f6cd6ff131c35396",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 131072,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_393476203d53c5ec3421ce9aac2597bb",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 131072,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_56344bae5a667f06a3ec5513a9290f6c",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 131072,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_0de4f21f02c9483a4b9902bbb0674f2f",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-131072",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 131072,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-131072", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_fd8dda5a5bf82d65908a91408077c1be",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 2097152,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_d2b3e4e9244d9a723fbfd14bd2aa360d",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 2097152,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_5bbaa82b52dc184d6a2217953c6bb2ed",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 2097152,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_11d280b77414e67fbf804b3edd652be3",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 2097152,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_c98ce6856ac1e5b8cf2abafc2950355c",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-2097152",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 2097152,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-2097152", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_0730ffc2933b697f41d88133155b9386",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 262144,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_526bb7f263427b3f436a597db6ba11f0",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 262144,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_f39ea1750248e5e6085a7ffb63578b8e",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 262144,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_09b7ee498866651cfe2c26900586ac15",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 262144,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_3387041344c617fbfb519f04a402afe2",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-262144",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 262144,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-262144", "o-80"
+      ]
+    },
+    {
+      "config_id": "cfg_d29a91efe83972314f2ed7fb7be5d545",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-120"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 524288,
+        "space_overhead": 120
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-120"
+      ]
+    },
+    {
+      "config_id": "cfg_20d669c8c72e6055ff8ff7b88237c0fd",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-150"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 524288,
+        "space_overhead": 150
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-150"
+      ]
+    },
+    {
+      "config_id": "cfg_aff74121bbaf88c2480686dbfc90d91c",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-200"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 524288,
+        "space_overhead": 200
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-200"
+      ]
+    },
+    {
+      "config_id": "cfg_9a25915290e236cd789332d205545bb3",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-40"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 524288,
+        "space_overhead": 40
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-40"
+      ]
+    },
+    {
+      "config_id": "cfg_23b27da5c1e3e6bbce0b5d8abcfc1f00",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "ocaml-trunk-cfb30145",
+        "commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "modifiers": [
+        "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek", "s-524288",
+        "o-80"
+      ],
+      "dimensions": {
+        "runtime": "trunk",
+        "minor_heap": 524288,
+        "space_overhead": 80
+      },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-trunk-cfb30145",
+      "_modifiers": [
+        "perf_grp1", "re-25", "md-2", "re_par-22", "md_par-8", "pin_lavyek",
+        "s-524288", "o-80"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "runtime",
+      "kind": "categorical",
+      "values": [ "trunk", "gc-pacing" ]
+    },
+    {
+      "name": "minor_heap",
+      "kind": "numeric",
+      "default": 262144,
+      "units": "words"
+    },
+    { "name": "space_overhead", "kind": "numeric", "default": 120 }
+  ],
+  "comparisons": [
+    {
+      "kind": "inter",
+      "label": "gc-pacing PR vs trunk merge-base",
+      "over": "runtime",
+      "mode": "pairwise",
+      "baseline": {
+        "runtime.version": "ocaml-trunk-cfb30145",
+        "runtime.options": [],
+        "runtime.commit": "cfb30145d9e6bbf99c15e875604d5d5fd320589e"
+      },
+      "variants": [
+        {
+          "runtime.version": "ocaml-gc-pacing",
+          "runtime.options": [],
+          "runtime.commit": "gc-pacing-new+stdlib-events"
+        }
+      ]
+    }
+  ],
+  "benchmarks": [
+    { "name": "coqc_corelib_stress", "suite": "macro-coq-monorepo" },
+    { "name": "cpdf_blacktext", "suite": "macro-cpdf-monorepo" },
+    { "name": "cpdf_merge", "suite": "macro-cpdf-monorepo" },
+    { "name": "cpdf_scale", "suite": "macro-cpdf-monorepo" },
+    { "name": "cpdf_squeeze", "suite": "macro-cpdf-monorepo" },
+    { "name": "devkit_gzip", "suite": "macro-devkit" },
+    { "name": "devkit_htmlstream", "suite": "macro-devkit" },
+    { "name": "devkit_network", "suite": "macro-devkit" },
+    { "name": "devkit_stre", "suite": "macro-devkit" },
+    { "name": "eio_fiber_stream", "suite": "macro-eio" },
+    { "name": "irmin_mem_rw", "suite": "macro-irmin" },
+    { "name": "liq_parse_typecheck", "suite": "macro-liquidsoap-lang" },
+    { "name": "liq_video_frames_pool", "suite": "macro-liq-video-frames" },
+    { "name": "menhir_ocamly", "suite": "macro-menhir-monorepo" },
+    { "name": "menhir_sql_parser", "suite": "macro-menhir-monorepo" },
+    { "name": "menhir_sysver", "suite": "macro-menhir-monorepo" },
+    { "name": "ocamlc_self_compile", "suite": "macro-ocamlc-self-compile" },
+    { "name": "ocamlformat_rocq", "suite": "macro-ocamlformat" },
+    { "name": "owl_gc", "suite": "macro-owl" },
+    { "name": "pplacer_testsuite", "suite": "macro-pplacer" },
+    { "name": "sedlex_tokenize", "suite": "macro-sedlex" },
+    { "name": "test_decompress", "suite": "macro-decompress" },
+    { "name": "ydump_repeat", "suite": "macro-yojson" },
+    { "name": "zarith_pi", "suite": "macro-zarith" }
+  ],
+  "_produced_by": "adapter 0.2 (from legacy)"
+}

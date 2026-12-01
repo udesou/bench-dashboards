@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.1",
+  "run_id": "micro-5.5.0-fp-flambda-N5",
+  "created_at": "micro-5.5.0-fp-flambda-N5",
+  "machine": { "hostname": "micro" },
+  "configs": [
+    {
+      "config_id": "cfg_6764783f1ec7acb76b469b65621be996",
+      "runtime": { "kind": "OCaml", "version": "5.5.0" },
+      "modifiers": [ "re-25", "md-2" ],
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-5.5.0",
+      "_modifiers": [ "perf_grp1", "re-25", "md-2" ]
+    },
+    {
+      "config_id": "cfg_ebbab61f0835c8050841871b4f86f6d8",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "5.5.0",
+        "options": [ "--enable-flambda" ]
+      },
+      "modifiers": [ "re-25", "md-2" ],
+      "dimensions": { "flambda": true },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-5.5.0-flambda",
+      "_modifiers": [ "perf_grp1", "re-25", "md-2" ]
+    },
+    {
+      "config_id": "cfg_e084dff434a60e27c85cda11bc90334e",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "5.5.0",
+        "options": [ "--enable-frame-pointers" ]
+      },
+      "modifiers": [ "re-25", "md-2" ],
+      "dimensions": { "fp": true },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-5.5.0-fp",
+      "_modifiers": [ "perf_grp1", "re-25", "md-2" ]
+    },
+    {
+      "config_id": "cfg_0f866fcd73dbe75e116a00dd1599d053",
+      "runtime": {
+        "kind": "OCaml",
+        "version": "5.5.0",
+        "options": [ "--enable-frame-pointers", "--enable-flambda" ]
+      },
+      "modifiers": [ "re-25", "md-2" ],
+      "dimensions": { "fp": true, "flambda": true },
+      "tools": [ "perf", "olly" ],
+      "_runtime_name": "ocaml-5.5.0-fp-flambda",
+      "_modifiers": [ "perf_grp1", "re-25", "md-2" ]
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "fp",
+      "kind": "boolean",
+      "default": false,
+      "label": "frame pointers"
+    },
+    { "name": "flambda", "kind": "boolean", "default": false }
+  ],
+  "comparisons": [
+    {
+      "kind": "inter",
+      "label": "5.5.0 micro: fp+flambda vs stock",
+      "over": "runtime",
+      "mode": "pairwise",
+      "baseline": { "runtime.version": "5.5.0", "runtime.options": [] },
+      "variants": [
+        {
+          "runtime.version": "5.5.0",
+          "runtime.options": [ "--enable-frame-pointers" ]
+        },
+        {
+          "runtime.version": "5.5.0",
+          "runtime.options": [ "--enable-flambda" ]
+        },
+        {
+          "runtime.version": "5.5.0",
+          "runtime.options": [
+            "--enable-frame-pointers", "--enable-flambda"
+          ]
+        }
+      ]
+    }
+  ],
+  "benchmarks": [
+    { "name": "LU_decomposition", "suite": "multicore-numerical" },
+    { "name": "LU_decomposition_multicore", "suite": "multicore-numerical" },
+    { "name": "algorithmic_differentiation", "suite": "multicore-effects" },
+    { "name": "alloc", "suite": "sandmark-sequential" },
+    { "name": "alloc_multicore", "suite": "multicore-simple-tests" },
+    { "name": "almabench", "suite": "sandmark-sequential" },
+    { "name": "array_bench_fold", "suite": "sandmark-sequential" },
+    { "name": "array_bench_forall", "suite": "sandmark-sequential" },
+    { "name": "array_bench_iter", "suite": "sandmark-sequential" },
+    { "name": "bdd", "suite": "sandmark-sequential" },
+    { "name": "big_array_bench_int32_rev", "suite": "sandmark-sequential" },
+    { "name": "big_array_bench_int_rev", "suite": "sandmark-sequential" },
+    { "name": "binarytrees5", "suite": "sandmark-with-packages" },
+    { "name": "binarytrees5_multicore", "suite": "multicore-numerical" },
+    { "name": "bytes_bench_blit", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_concat", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_contains", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_get", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_index", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_iter", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_map", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_sub", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_trim", "suite": "sandmark-sequential" },
+    { "name": "bytes_bench_uppercase_ascii", "suite": "sandmark-sequential" },
+    { "name": "capi_few_args_alloc", "suite": "sandmark-sequential" },
+    { "name": "capi_few_args_noalloc", "suite": "sandmark-sequential" },
+    { "name": "capi_many_args_alloc", "suite": "sandmark-sequential" },
+    { "name": "capi_many_args_noalloc", "suite": "sandmark-sequential" },
+    { "name": "capi_no_args_alloc", "suite": "sandmark-sequential" },
+    { "name": "capi_no_args_noalloc", "suite": "sandmark-sequential" },
+    { "name": "crout_decomposition", "suite": "sandmark-sequential" },
+    { "name": "durand_kerner_aberth", "suite": "sandmark-sequential" },
+    { "name": "effect_throughput_perform", "suite": "multicore-effects" },
+    {
+      "name": "effect_throughput_perform_drop",
+      "suite": "multicore-effects"
+    },
+    { "name": "effect_throughput_val", "suite": "multicore-effects" },
+    { "name": "eratosthenes", "suite": "multicore-effects" },
+    { "name": "evolutionary_algorithm", "suite": "multicore-numerical" },
+    {
+      "name": "evolutionary_algorithm_multicore",
+      "suite": "multicore-numerical"
+    },
+    { "name": "fannkuchredux", "suite": "sandmark-sequential" },
+    { "name": "fannkuchredux_multicore", "suite": "multicore-numerical" },
+    { "name": "fasta3", "suite": "sandmark-with-packages" },
+    { "name": "fasta6", "suite": "sandmark-with-packages" },
+    { "name": "fft", "suite": "sandmark-sequential" },
+    { "name": "finalise_10", "suite": "sandmark-sequential" },
+    { "name": "finalise_100", "suite": "sandmark-sequential" },
+    { "name": "finalise_50", "suite": "sandmark-sequential" },
+    { "name": "floyd_warshall", "suite": "multicore-numerical" },
+    { "name": "floyd_warshall_multicore", "suite": "multicore-numerical" },
+    { "name": "game_of_life", "suite": "multicore-numerical" },
+    { "name": "game_of_life_multicore", "suite": "multicore-numerical" },
+    { "name": "globroots_mp", "suite": "multicore-gcroots" },
+    { "name": "globroots_seq", "suite": "multicore-gcroots" },
+    { "name": "globroots_sp", "suite": "multicore-gcroots" },
+    { "name": "grammatrix", "suite": "multicore-grammatrix" },
+    { "name": "grammatrix_multicore", "suite": "multicore-grammatrix" },
+    { "name": "graph500seq", "suite": "sandmark-with-deps" },
+    { "name": "hamming", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_add_duplicate", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_add_resizing", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_add_sized", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_caml_hash_int", "suite": "sandmark-sequential" },
+    {
+      "name": "hashtbl_bench_caml_hash_tuple",
+      "suite": "sandmark-sequential"
+    },
+    { "name": "hashtbl_bench_filter_map", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_find", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_fold", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_int_find1", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_int_find2", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_int_replace1", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_int_replace2", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_iter", "suite": "sandmark-sequential" },
+    { "name": "hashtbl_bench_remove", "suite": "sandmark-sequential" },
+    { "name": "kb", "suite": "sandmark-sequential" },
+    { "name": "kb_no_exc", "suite": "sandmark-sequential" },
+    { "name": "kernel1_run_multicore", "suite": "graph500par" },
+    { "name": "knucleotide", "suite": "sandmark-with-deps" },
+    { "name": "knucleotide3", "suite": "sandmark-with-deps" },
+    { "name": "lazy_primes", "suite": "sandmark-sequential" },
+    { "name": "lazylist_large", "suite": "sandmark-sequential" },
+    { "name": "lazylist_small", "suite": "sandmark-sequential" },
+    { "name": "levinson_durbin", "suite": "sandmark-sequential" },
+    { "name": "lexifi-g2pp", "suite": "sandmark-sequential" },
+    { "name": "lists_float_large", "suite": "sandmark-sequential" },
+    { "name": "lists_float_small", "suite": "sandmark-sequential" },
+    { "name": "lists_int_array_large", "suite": "sandmark-sequential" },
+    { "name": "lists_int_large", "suite": "sandmark-sequential" },
+    { "name": "lists_int_small", "suite": "sandmark-sequential" },
+    { "name": "lists_string_large", "suite": "sandmark-sequential" },
+    { "name": "mandelbrot6", "suite": "sandmark-with-packages" },
+    { "name": "map_bench_add", "suite": "sandmark-sequential" },
+    { "name": "map_bench_add_duplicate", "suite": "sandmark-sequential" },
+    { "name": "map_bench_find", "suite": "sandmark-sequential" },
+    { "name": "map_bench_fold", "suite": "sandmark-sequential" },
+    { "name": "map_bench_for_all", "suite": "sandmark-sequential" },
+    { "name": "map_bench_iter", "suite": "sandmark-sequential" },
+    { "name": "map_bench_map", "suite": "sandmark-sequential" },
+    { "name": "map_bench_remove", "suite": "sandmark-sequential" },
+    { "name": "markbench", "suite": "sandmark-sequential" },
+    { "name": "matrix_multiplication", "suite": "multicore-numerical" },
+    {
+      "name": "matrix_multiplication_multicore",
+      "suite": "multicore-numerical"
+    },
+    {
+      "name": "matrix_multiplication_tiling_multicore",
+      "suite": "multicore-numerical"
+    },
+    { "name": "mergesort", "suite": "multicore-numerical" },
+    { "name": "mergesort_multicore", "suite": "multicore-numerical" },
+    { "name": "minilight", "suite": "sandmark-sequential" },
+    { "name": "minilight_multicore", "suite": "multicore-minilight" },
+    { "name": "morestacks", "suite": "sandmark-sequential" },
+    { "name": "msort_ints", "suite": "mpl" },
+    { "name": "msort_strings", "suite": "mpl" },
+    { "name": "naive_multilayer", "suite": "sandmark-sequential" },
+    { "name": "nbody", "suite": "multicore-numerical" },
+    { "name": "nbody_benchmarksgame", "suite": "sandmark-with-packages" },
+    { "name": "nbody_multicore", "suite": "multicore-numerical" },
+    { "name": "nqueens", "suite": "multicore-numerical" },
+    { "name": "nqueens_multicore", "suite": "multicore-numerical" },
+    {
+      "name": "pervasives_bench_compare_floats",
+      "suite": "sandmark-sequential"
+    },
+    {
+      "name": "pervasives_bench_compare_ints",
+      "suite": "sandmark-sequential"
+    },
+    {
+      "name": "pervasives_bench_compare_lists",
+      "suite": "sandmark-sequential"
+    },
+    {
+      "name": "pervasives_bench_compare_strings",
+      "suite": "sandmark-sequential"
+    },
+    {
+      "name": "pervasives_bench_equal_floats",
+      "suite": "sandmark-sequential"
+    },
+    { "name": "pervasives_bench_equal_ints", "suite": "sandmark-sequential" },
+    {
+      "name": "pervasives_bench_equal_lists",
+      "suite": "sandmark-sequential"
+    },
+    {
+      "name": "pervasives_bench_equal_strings",
+      "suite": "sandmark-sequential"
+    },
+    { "name": "pidigits5", "suite": "sandmark-with-packages" },
+    { "name": "pingpong_multicore", "suite": "multicore-simple-tests" },
+    { "name": "primes", "suite": "mpl" },
+    { "name": "qr_decomposition", "suite": "sandmark-sequential" },
+    { "name": "quicksort", "suite": "multicore-numerical" },
+    { "name": "quicksort_multicore", "suite": "multicore-numerical" },
+    { "name": "raytracer", "suite": "mpl" },
+    { "name": "rec_eff_ack", "suite": "multicore-effects" },
+    { "name": "rec_eff_evenodd", "suite": "multicore-effects" },
+    { "name": "rec_eff_fib", "suite": "multicore-effects" },
+    { "name": "rec_eff_motzkin", "suite": "multicore-effects" },
+    { "name": "rec_eff_sudan", "suite": "multicore-effects" },
+    { "name": "rec_eff_tak", "suite": "multicore-effects" },
+    { "name": "rec_seq_ack", "suite": "multicore-effects" },
+    { "name": "rec_seq_evenodd", "suite": "multicore-effects" },
+    { "name": "rec_seq_fib", "suite": "multicore-effects" },
+    { "name": "rec_seq_motzkin", "suite": "multicore-effects" },
+    { "name": "rec_seq_sudan", "suite": "multicore-effects" },
+    { "name": "rec_seq_tak", "suite": "multicore-effects" },
+    { "name": "regexredux2", "suite": "sandmark-with-deps" },
+    { "name": "revcomp2", "suite": "sandmark-with-deps" },
+    { "name": "sequence_cps", "suite": "sandmark-sequential" },
+    { "name": "set_bench_add_rem", "suite": "sandmark-sequential" },
+    { "name": "set_bench_fold", "suite": "sandmark-sequential" },
+    { "name": "set_bench_mem", "suite": "sandmark-sequential" },
+    { "name": "soli", "suite": "sandmark-sequential" },
+    { "name": "spectralnorm2", "suite": "sandmark-with-packages" },
+    { "name": "spectralnorm2_multicore", "suite": "multicore-numerical" },
+    { "name": "stack_bench_fold", "suite": "sandmark-sequential" },
+    { "name": "stack_bench_push_pop", "suite": "sandmark-sequential" },
+    { "name": "stacks_floats_large", "suite": "sandmark-sequential" },
+    { "name": "stacks_floats_small", "suite": "sandmark-sequential" },
+    { "name": "stacks_ints_large", "suite": "sandmark-sequential" },
+    { "name": "stacks_ints_small", "suite": "sandmark-sequential" },
+    { "name": "str_bench_global_replace", "suite": "sandmark-sequential" },
+    { "name": "str_bench_regexp", "suite": "sandmark-sequential" },
+    { "name": "str_bench_search_forward", "suite": "sandmark-sequential" },
+    { "name": "str_bench_split", "suite": "sandmark-sequential" },
+    { "name": "str_bench_string_match", "suite": "sandmark-sequential" },
+    {
+      "name": "str_bench_string_partial_match",
+      "suite": "sandmark-sequential"
+    },
+    { "name": "stress_large", "suite": "sandmark-sequential" },
+    { "name": "stress_small", "suite": "sandmark-sequential" },
+    { "name": "string_bench_blit", "suite": "sandmark-sequential" },
+    { "name": "string_bench_compare", "suite": "sandmark-sequential" },
+    { "name": "string_bench_concat", "suite": "sandmark-sequential" },
+    { "name": "string_bench_contains", "suite": "sandmark-sequential" },
+    { "name": "string_bench_equal", "suite": "sandmark-sequential" },
+    { "name": "string_bench_get", "suite": "sandmark-sequential" },
+    { "name": "string_bench_index", "suite": "sandmark-sequential" },
+    { "name": "string_bench_iter", "suite": "sandmark-sequential" },
+    { "name": "string_bench_map", "suite": "sandmark-sequential" },
+    { "name": "string_bench_split_on_char", "suite": "sandmark-sequential" },
+    { "name": "string_bench_sub", "suite": "sandmark-sequential" },
+    { "name": "string_bench_trim", "suite": "sandmark-sequential" },
+    {
+      "name": "string_bench_uppercase_ascii",
+      "suite": "sandmark-sequential"
+    },
+    { "name": "test_lwt", "suite": "sandmark-with-packages" },
+    { "name": "test_queue_parallel", "suite": "multicore-structures" },
+    { "name": "test_queue_sequential", "suite": "multicore-structures" },
+    { "name": "test_sched", "suite": "sandmark-with-packages" },
+    { "name": "test_spsc_queue_parallel", "suite": "multicore-structures" },
+    {
+      "name": "test_spsc_queue_pingpong_parallel",
+      "suite": "multicore-structures"
+    },
+    { "name": "test_spsc_queue_sequential", "suite": "multicore-structures" },
+    { "name": "test_stack_parallel", "suite": "multicore-structures" },
+    { "name": "test_stack_sequential", "suite": "multicore-structures" },
+    { "name": "tokens", "suite": "mpl" },
+    { "name": "weak_htbl", "suite": "sandmark-sequential" },
+    { "name": "weakretain_25_large", "suite": "sandmark-sequential" },
+    { "name": "weakretain_25_small", "suite": "sandmark-sequential" },
+    { "name": "weakretain_75_large", "suite": "sandmark-sequential" },
+    { "name": "weakretain_75_small", "suite": "sandmark-sequential" },
+    { "name": "zarith_fact", "suite": "sandmark-with-packages" },
+    { "name": "zarith_fib", "suite": "sandmark-with-packages" },
+    { "name": "zarith_tak", "suite": "sandmark-with-packages" },
+    { "name": "zdd", "suite": "sandmark-sequential" }
+  ],
+  "_produced_by": "adapter 0.2 (from legacy)"
+}
